@@ -21,8 +21,8 @@ Rootthecause / Liv
 
 March 10, 2026: Thanks for giving this repro more than 100 stars! ⭐️
 
-# Important Project Upate
-This project wont be developed any further after the DCDCv9-4r0 release. 
+# Important Project Update
+This project won't be developed any further after the DCDCv9-4r0 release. 
 As I finally got a foothold in the job market, I can no longer continue this project due to conflict of interests. Unfortunately, this also includes my help in the forums section, but I’ll keep the forum open and like to encourage everyone to help each other when looking for answers/solutions. 
 As the design of the converter has been possible for many years, design tools and documentation are widely available online. Do not hesitate to adapt, change, and improve my design - it's open source for a reason ;) 
 If you have published a modified/improved design, you can share a link on [this page](https://github.com/Rootthecause/DCDC/discussions/22) so others can find it, as I won’t accept pull requests for this repro. Please add a change log, so others know what you improved, etc. :) 

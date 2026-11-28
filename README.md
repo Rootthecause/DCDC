@@ -106,11 +106,10 @@ Features
 - minimum isolation distance 4.5 mm (According to rule EV 4.3.6, Table 5, Conformal Coating: 600V DC -> min. 4 mm spacing required)
 - optional back side connectors for on-PCB mount 
 - "FSG-Rules 2026 v1.1 conform", the complaint #10 was resolved in the v9-3r1.4 release. Teams were able to pass at FSCH, FSA, FSCZ in 2026 [more to come]. NOTE: As converters are manufactured by the teams with individual components (such as the HF-litz wire), they must be able to show e.g. isolation ratings. Without this, passing the technical inspection may be at the discretion of the scrutineer.
-</strong>
-![](https://github.com/Rootthecause/DCDC/blob/main/documentation/pictures/DCDCv9-4_efficiency.png?raw=true)
+</strong><br>
 <br>
-![](https://github.com/Rootthecause/DCDC/blob/main/documentation/pictures/DCDCv9-4_1.jpeg?raw=true)
-<br>
+![](https://github.com/Rootthecause/DCDC/blob/main/documentation/pictures/DCDCv9-4_efficiency.png?raw=true)<br>
+![](https://github.com/Rootthecause/DCDC/blob/main/documentation/pictures/DCDCv9-4_1.jpeg?raw=true) <br>
 <br>
 
 ### Future plans

@@ -3,12 +3,12 @@
 [![Discord](https://img.shields.io/badge/DCDC_Discord_Server-7289da)](https://discord.gg/3PkHGpJvR4)
 
 
-![](https://github.com/Rootthecause/DCDC/blob/main/documentation/pictures/header.png?raw=true)
+![](https://github.com/Rootthecause/DCDC/blob/main/documentation/pictures/DCDCv9-3_header.png?raw=true)
 
 Dear Formula Student Teams,
 
 I've designed a High Voltage DC/DC Converter to replace our LV Battery. Feel free to use it as well!<br>
-Although this design (and previous versions) have passed two times FSG scrutineering and have been operating without any issues for over 6 months, <strong>always manufacture at your own risk!</strong><br>
+Although this design (and previous versions) have passed two times FSG scrutineering and have been operating without any issues for more than one year (v9-3), <strong>always manufacture at your own risk!</strong><br>
 If you encountered any bugs or have suggestions for improvement, please use the GitHub [issues form](https://github.com/Rootthecause/DCDC/issues/new). For discussions and technical questions, kindly use the [discussion bord](https://github.com/Rootthecause/DCDC/discussions).<br> 
 
 This design is published as open-source hardware under the CERN-OHL-W license and can be found on GitHub: https://github.com/Rootthecause/DCDC<br>
@@ -20,14 +20,21 @@ Best regards,
 Rootthecause / Liv 
 
 March 10, 2026: Thanks for giving this repro more than 100 stars! ⭐️
+
+# Important Project Upate
+This project wont be developed any further after the DCDCv9-4r0 release. 
+As I finally got a foothold in the job market, I can no longer continue this project due to conflict of interests. Unfortunately, this also includes my help in the forums section, but I’ll keep the forum open and like to encourage everyone to help each other when looking for answers/solutions. 
+As the design of the converter has been possible for many years, design tools and documentation are widely available online. Do not hesitate to adapt, change, and improve my design - it's open source for a reason ;) 
+If you have published a modified/improved design, you can share a link on [this page](https://github.com/Rootthecause/DCDC/discussions/22) so others can find it, as I won’t accept pull requests for this repro. Please add a change log, so others know what you improved, etc. :) 
 <br>
 
 # Updates
-### For recent updates on building a v9-3 replica, please read [the v9-3 Build Notes](https://github.com/Rootthecause/DCDC/blob/main/v9-3_build_notes.md).
+### For recent updates on building a v9-4 replica, please read [the v9-4 Build Notes](https://github.com/Rootthecause/DCDC/blob/main/v9-4_build_notes.md).
 
 |Date YYMMDD| Description |
 |:---------------------:|:------|
-|260812|**Urgent notice:** The distance between F1 and RV1 is too small, which can lead to a arc on the HV side while the DCDC is enabled. As long as both components do not touch each other conformal coating would prevent the insulation fault, however the actual spacing is influenced by mechanical tolerances. As a hotfix, isolating glue can be used to fill the gap and/or [low profile fuse clips](https://www.mouser.de/de/ProductDetail/576-01220090Z) (currently untested, should be less wide). The current spacings on the top copper layer between the components are sufficinet with conformal coating. More details on this issue will be added to the Build Notes soon.|
+|261128| Release of the DCDCv9-4r0. Please see release notes for more details. Removed superfluous v9-4_dev branch |
+|260812|**Urgent notice:** [does apply to all v9-3 releases, fixed in v9-4r0] The distance between F1 and RV1 is too small, which can lead to a arc on the HV side while the DCDC is enabled. As long as both components do not touch each other conformal coating would prevent the insulation fault, however the actual spacing is influenced by mechanical tolerances. As a hotfix, isolating glue can be used to fill the gap and/or [low profile fuse clips](https://www.mouser.de/de/ProductDetail/576-01220090Z) (currently untested, should be less wide). The current spacings on the top copper layer between the components are sufficinet with conformal coating. More details on this issue will be added to the Build Notes soon.|
 |260730| Currently used resonant C0G capacitors might cause converter failures. See [v9-3 Build Notes](https://github.com/Rootthecause/DCDC/blob/main/v9-3_build_notes.md) for more details.| 
 |260609| Added new [v9-4_dev](https://github.com/Rootthecause/DCDC/tree/v9-4_dev) branch. This version is currently untested and not recommended for use. Some components were improved, like D14, U1, U11, Q8, Q9, Q10, Q11. SR FETs have more vias and 20% larger cooling surface. Increased TS side control voltage from 12V to 15V for lower conduction losses.|
 |260326 | Update on [v10 development](https://github.com/Rootthecause/DCDC/discussions/9#discussioncomment-16319278) currently being slowed down due to transformer issues.|
@@ -43,16 +50,16 @@ March 10, 2026: Thanks for giving this repro more than 100 stars! ⭐️
 # Important documents
 |File | | |
 |:---------------------:|:--------------:|:------:|
-| Documentation [PDF] | [ENGLISH](https://github.com/Rootthecause/DCDC/blob/main/documentation/Documentation_DCDCv9-3r_EN.pdf)| [GERMAN](https://github.com/Rootthecause/DCDC/blob/main/documentation/Documentation_DCDCv9-3r_GER.pdf) [Discontinued*]|
-| Build Guide [PDF] | [ENGLISH](https://github.com/Rootthecause/DCDC/blob/main/documentation/Build_Guide_DCDCv9-3r_EN.pdf)| [GERMAN](https://github.com/Rootthecause/DCDC/blob/main/documentation/Build_Guide_DCDCv9-3r_GER.pdf) [Discontinued*]|
-| Data sheet [PDF] | [ENGLISH](https://github.com/Rootthecause/DCDC/blob/main/documentation/Datasheet_DCDCv9-3.pdf)|-|
+| Documentation [PDF] | [ENGLISH](https://github.com/Rootthecause/DCDC/blob/main/documentation/Documentation_DCDCv9-3r_EN.pdf)*| [GERMAN](https://github.com/Rootthecause/DCDC/blob/main/documentation/Documentation_DCDCv9-3r_GER.pdf)*|
+| Build Guide [PDF] | [ENGLISH](https://github.com/Rootthecause/DCDC/blob/main/documentation/Build_Guide_DCDCv9-3r_EN.pdf)*| [GERMAN](https://github.com/Rootthecause/DCDC/blob/main/documentation/Build_Guide_DCDCv9-3r_GER.pdf)*|
+| Data sheet [PDF] | [ENGLISH](https://github.com/Rootthecause/DCDC/blob/main/documentation/Datasheet_DCDCv9-3.pdf)*|-|
 | KiCAD Files| [ENGLISH](https://github.com/Rootthecause/DCDC/tree/main/kicad)|-|
 | Schematic [PDF] | [ENGLISH](https://github.com/Rootthecause/DCDC/blob/main/kicad/DCDCv9-3.pdf) |-|
-| LTspice Simulation| [ENGLISH](https://github.com/Rootthecause/DCDC/tree/main/ltspice)|-|
-| Measurements Table [xlsx] | [ENGLISH](https://github.com/Rootthecause/DCDC/blob/main/documentation/DCDCv9-3_Table.xlsx) |-|
-| Scrutineering Support Presentation [PPTX] | [ENGLISH](https://github.com/Rootthecause/DCDC/blob/main/documentation/scrutineering_support_files/DCDCv9-3_Scrutineering_Support_Presentation.pptx)|-|
+| LTspice Simulation| [ENGLISH](https://github.com/Rootthecause/DCDC/tree/main/ltspice)*|-|
+| Measurements Table [xlsx] | [ENGLISH](https://github.com/Rootthecause/DCDC/blob/main/documentation/DCDCv9-3_Table.xlsx)* |-|
+| Scrutineering Support Presentation [PPTX] | [ENGLISH](https://github.com/Rootthecause/DCDC/blob/main/documentation/scrutineering_support_files/DCDCv9-3_Scrutineering_Support_Presentation.pptx)*|-|
 
-*will not be updated after the DCDCv9-3r1.4 release (March 14, 2026).
+*is not updated after the DCDCv9-3r1.4 release (March 14, 2026). See DCDCv9-4r0 release notes for more details.
 
 <br>
 
@@ -72,7 +79,7 @@ Stick with it - the results speak for themselves.<br>
 <br>
 # Technical Specifications
 
-The DCDCv9-3 is a galvanically isolated DC/DC converter, designed to convert voltages from 200 V to 600 V down to 24 V with max. 500 W continuous output power. The low weight of 167 grams and the small footprint of a credit card (85.6 x 54 mm) are well suited to the automotive industry for supplying low-voltage systems from HV Batteries. The dynamic operating frequency between 90 and 200 kHz ensures high efficiency for various loads as well as good EMI compliance due to the resonant LLC soft switching topology. Customized versions allow output voltages from 12 V to 48 V.
+The DCDCv9-4 is a galvanically isolated DC/DC converter, designed to convert voltages from 200 V to 600 V down to 24 V with max. 500 W continuous output power. The low weight of 167 grams and the small footprint of a credit card (85.6 x 54 mm) are well suited to the automotive industry for supplying low-voltage systems from HV Batteries. The dynamic operating frequency between 90 and 200 kHz ensures high efficiency for various loads as well as good EMI compliance due to the resonant LLC soft switching topology. Customized versions allow output voltages from 12 V to 48 V.
 <strong>
 
 - Input Voltage Range: 200 to 600 V 
@@ -83,9 +90,9 @@ The DCDCv9-3 is a galvanically isolated DC/DC converter, designed to convert vol
 	- 60 Seconds:&ensp;&ensp;&ensp;750 W
 - max. continous Output Power at 200V: 300 W
 - max. continous Output Power at 300V: 500 W
-- Efficiency up to 96.9 % at 500 W load / 500 V input
+- Efficiency up to 97.0 % at 750 W load / 500 V input
 - Size: 85.6 x 54 mm x 45 mm
-- Weight: 167 grams
+- Weight: 174 grams
 
 Features
 - built-in solid-state precharge
@@ -100,6 +107,9 @@ Features
 - optional back side connectors for on-PCB mount 
 - "FSG-Rules 2026 v1.1 conform", the complaint #10 was resolved in the v9-3r1.4 release. Teams were able to pass at FSCH, FSA, FSCZ in 2026 [more to come]. NOTE: As converters are manufactured by the teams with individual components (such as the HF-litz wire), they must be able to show e.g. isolation ratings. Without this, passing the technical inspection may be at the discretion of the scrutineer.
 </strong>
+![](https://github.com/Rootthecause/DCDC/blob/main/documentation/pictures/DCDCv9-4_efficiency.png?raw=true)
+<br>
+![](https://github.com/Rootthecause/DCDC/blob/main/documentation/pictures/DCDCv9-4_1.jpeg?raw=true)
 <br>
 <br>
 
@@ -143,6 +153,8 @@ a converter with PCB transformer in the MHz range might also be possible.
   - TU Graz Racing, Austria, 2025 + 2026
   - Anonymous team, Germany, 2025
   - Anonymous team, Czech, 2025
+  - Anonymous team, Germany, 2026
+  - Anonymous team, Germany, 2026
   - Anonymous team, (modified version), England, 2026
   - Arrabona Racing Team, Hungary, 2026 
 <br>

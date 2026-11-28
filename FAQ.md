@@ -1,18 +1,17 @@
 # <span style="color:green">Q&A</span>
 
 Q: &ensp;How long does it take to build and test a DCDC?<br>
-A: &ensp; If you are really nuts, you can do it as a single person in one day (but I don't recommend this). There are currently 190 components on the board, which can be soldered in 2 - 3 hours with good preparation and experience using solder paste (without stecil) and hot air. The longest time is needed to find and assign the correct components to the footprints. A board preassembled by JLC PCB (SMD only) may already contain approx. 80% of the components. This means that only about an hour is needed for the remaining components. The coil formers for the transformer require 2-4 hours depending on the SLA printer. Winding takes approx. 1 hour. Grinding and gluing the ETD cores takes approx. 30 minutes. Cleaning and drying of circuit boards, cores, SLA prints: total approx. 1 hour.<br>
+A: &ensp; If you are really nuts, you can do it as a single person in one day (but I don't recommend this). There are currently 190 components on the board, which can be soldered in 2 - 3 hours with good preparation and experience using solder paste (without stecil) and hot air. The longest time is needed to find and assign the correct components to the footprints. A board preassembled by JLC PCB (SMD only) may already contain approx. 80% of the components. This means that only about an hour is needed for the remaining components. The coil formers for the transformer require 2-4 hours depending on the SLA printer. Winding takes approx. 1 hour. Gluing the ETD cores takes approx. 5 minutes (+1h for letting the glue harden). Cleaning and drying of circuit boards, cores, SLA prints: total approx. 1 hour.<br>
 If you want to build it properly, plan 1-2 days for building it, and 1-2 Weeks for lab testing before installing it.
 
 Q: &ensp; Can I buy a whole converter from you?<br>
-A: &ensp; Currently no. Assembling and testing it in a proper way would be so much work that (depending on demand) I couldn't do anything else. The cost of the effort would be many times higher than the material value of the converter, and the DIY idea is somewhat lost. The legal responsibility in the event of problems or errors is also difficult. All tests of a converter up to completion are carried out to the best of my knowledge, but are not recognised or certified. However, it might be possible to obtain partially assembled boards and UL94 V-0 coil formers for further assembly from me.<br>
-_Are you interested in making a larger production of the converter? Feel free to contact me via Reddit!_<br>
+A: &ensp; No. Assembling and testing it in a proper way would be so much work that (depending on demand) I couldn't do anything else. The cost of the effort would be many times higher than the material value of the converter, and the DIY idea is somewhat lost. The legal responsibility in the event of problems or errors is also difficult. All tests of a converter up to completion are carried out to the best of my knowledge, but are not recognised or certified. Also I can't sell it due to conflict of interests.<br>
+<br>
 
 Q:	&ensp;HELP! QUICK!!!!1! DCDC broke!<br>
 A:	&ensp;Well, that's you turn to learn ;)<br>
-Please open a new issue. I will deliberately be slow in answering urgent questions, as there was enough time available with good planning - so at least try not to make it look urgent.
+Please open a new issue, and hope that somebody can answer it, as I can no longer help in the forum myself due to conflict of interests.
 Provide as much information as possible (e.g. how long the converter has been turned on, ambient temperatures, input voltage, output load, ...) and add pictures if relevant.
-I will try to help to the best of my availability, but as this is not my job, I cannot guarantee anything.
 
 Q: 	&ensp;I need [insert voltage here], can I do that?<br>
 A: 	&ensp;You could change the feedback voltage divider for small adjustments (+-2V or so from 24V).<br>
@@ -31,7 +30,7 @@ A: 	&ensp;I have been using one for 10€ from amazon for many years, which can 
 If you want to support me, you can use my affiliate link where I get a small commission 
 when a purchase is made: https://amzn.to/3TRJJif<br>
 In the docs there is an additional folder 'HV Source' for a 3D-printed case which also 
-uses a rotary potentiometer instead of the trim pot. If there is enough interest, I will make a build guide for it.
+uses a rotary potentiometer instead of the trim pot.
 Please add at least 100 uF (check voltage rating!) externally to the output, otherwise the feedback loop can be unstable in certain situations.<br> 
 
 Q: &ensp; How reliable is the converter?<br>
@@ -42,7 +41,7 @@ Typical tests are:
 - full load test for the intended voltage range (check temperatures with themal imaging)
 - efficiency test for the intended voltage and load range
 - mad scruti test: Try destroying the converter by playing around with the DC/DC enable switch (precharge and turn on/off sequence should be always in safe state)
-- hot box test: put the converter inside a small enclosure (2-5l volume) for ≥ 30 mins and record the temperatures inside. A restart should be possible after 30 mins and ≥ 60°C air temperature
+- hot box test: put the converter inside a small enclosure (2-5l volume) for ≥ 30 mins and record the temperatures inside. An instant restart should be possible after 30 mins and ≥ 60°C air temperature
 - turn-on tests: Monitor switching frequency, inrush currents and voltages (Input/Output/C_r) to confirm that no component limits are exceeded
 - Control loop stability test: Apply load jumps and short circuits (!) to the output and observe whether the control loop overshoots and reacts quickly enough
 - Miscellaneous: Start capacitor max. start time and long-term storage test (leakage current), Internal power supplies (voltages/currents), Synchronous rectification Waveforms 
@@ -85,10 +84,10 @@ Learn more about this here: https://choosealicense.com/licenses/cern-ohl-w-2.0/<
 Q:	&ensp;I've got a question not listed here, can I contact you?<br>
 A:	&ensp;Please use the [Discussions](https://github.com/Rootthecause/DCDC/discussions) on GitHub for techical related questions.<br> 
 
-Q:	&ensp;Is there a way to support your projects?<br>
-A:	&ensp;Yes, there are two ways: Sharing your findings and results of your own DCDC build as well was financial support for development of this and future projects: https://ko-fi.com/rootthecause<br>
-&ensp;&ensp;&ensp; Thanks a lot!
-
 Q: &ensp; I measure something weird [...]<br>
 A: &ensp; Make sure that your measuring device is properly isolated. Sometimes small leakage currents can cause unwanted voltages, since we're woking with up to 600V. <br>
 Also make sure to use a ground spring when working with an oscilloscope for measuring fast signals.<br>
+
+Q:	&ensp;Is there a way to support your projects?<br>
+A:	&ensp;Yes: Sharing your findings and results of your own DCDC build.<br>
+&ensp;&ensp;&ensp; Thanks a lot!

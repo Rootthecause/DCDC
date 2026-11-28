@@ -33,7 +33,7 @@ If you have published a modified/improved design, you can share a link on [this 
 
 |Date YYMMDD| Description |
 |:---------------------:|:------|
-|261128| Release of the DCDCv9-4r0. Please see release notes for more details. Removed superfluous v9-4_dev branch |
+|261128| Release of the DCDCv9-4r0. Please see release notes for more details. Removed superfluous v9-4_dev and v10_dev branch. See [v9-4r0 release Notes](https://github.com/Rootthecause/DCDC/releases/tag/v9-4r00) for more details.|
 |260812|**Urgent notice:** [does apply to all v9-3 releases, fixed in v9-4r0] The distance between F1 and RV1 is too small, which can lead to a arc on the HV side while the DCDC is enabled. As long as both components do not touch each other conformal coating would prevent the insulation fault, however the actual spacing is influenced by mechanical tolerances. As a hotfix, isolating glue can be used to fill the gap and/or [low profile fuse clips](https://www.mouser.de/de/ProductDetail/576-01220090Z) (currently untested, should be less wide). The current spacings on the top copper layer between the components are sufficinet with conformal coating. More details on this issue will be added to the Build Notes soon.|
 |260730| Currently used resonant C0G capacitors might cause converter failures. See [v9-3 Build Notes](https://github.com/Rootthecause/DCDC/blob/main/v9-3_build_notes.md) for more details.| 
 |260609| Added new [v9-4_dev](https://github.com/Rootthecause/DCDC/tree/v9-4_dev) branch. This version is currently untested and not recommended for use. Some components were improved, like D14, U1, U11, Q8, Q9, Q10, Q11. SR FETs have more vias and 20% larger cooling surface. Increased TS side control voltage from 12V to 15V for lower conduction losses.|
